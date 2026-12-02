@@ -1,71 +1,44 @@
 ﻿종목코드,종목명,진입가,오늘종가
-ADACU,American Drive Acquisition Units,10.23,10.3
-ADP,Automatic Data Processing  Inc.,313.43,315.16
-ADPT,Adaptive Biotechnologies Corporation,30.26,30.89
-ATEX,Anterix Inc.,91.81,95.98
-ATLQ,Atlantic Acquisition Corp I,10.05,10.06
-BLMN,Bloomin' Brands  Inc.,10.98,11.67
-BNTX,Biontech SE ADR,91.29,91.69
-CBIO,Crescent Biopharma  Inc.,14.76,18.97
-CBRL,Cracker Barrel Old Country Store Inc,74.34,75.73
-CCCTU,Columbus Circle Capital III Units,10.05,10.06
-CHRW,C.H. Robinson Worldwide  Inc.,143.59,143.68
-CHTR,Charter Communications  Inc.,139.19,150.23
-CMCSA,Comcast Corporation,25.6,25.6
-CPHC,Canterbury Park Holding Corp,15.99,16.0
-CRVS,Corvus Pharmaceuticals  Inc.,11.47,11.84
-CUB,Lionheart Holdings,10.98,11.0
-CUBWU,Lionheart Holdings Units,11.08,14.39
-DSGR,Distribution Solutions Group  Inc.,35.08,35.15
-EMBC,Embecta Corp.,6.86,7.95
-FDMM,Freedom Metals Acquisition Corp,9.84,9.85
-FGC,FG Communities Holdings Inc,6.28,6.51
-FMACU,Future Money Acquisition Units,10.13,10.21
-FULC,Fulcrum Therapeutics  Inc.,3.77,3.88
-FXACU,FortuneX Acquisition Units,10.16,10.5
-GPATU,GP Act III Acquisition Units,11.5,11.9
-GSHR,Gesher Acquisition II Corp,10.66,10.68
-GUACU,Berto Acquisition II Units,10.04,10.16
-HBANL,Huntington Bancshares Dep Shs Repstg 1 40Th Int Non Cum Perp Prf Depositary,24.84,24.93
-HBANP,Huntington Bancshares 4.500 Depositary Shares Rep Perp Prf Shs Series H,15.18,15.83
-HCACU,Hall Chadwick Acquisition Units,10.57,10.59
-ICCC,ImmuCell Corp,11.42,11.94
-IDXX,IDEXX Laboratories  Inc.,706.65,709.24
-IMUX,Immunic  Inc.,8.12,9.99
-IRLA,IRulya Therapeutics Inc,40.59,41.62
-JACK,Jack in the Box Inc,14.83,15.13
-KRSA,Korsana Biosciences  Inc.,37.56,44.66
-KYMR,Kymera Therapeutics  Inc.,138.86,173.0
-LAFAU,LaFayette Acquisition Units,10.26,10.31
-LIN,Linde PLC,526.55,530.34
-LIND,Lindblad Expeditions Holdings  Inc.,37.38,40.56
-LPBBU,Launch Two Acquisition Units,10.91,11.75
-MBBC,Marathon Bancorp Inc,15.0,15.02
-MIRM,Mirum Pharmaceuticals  Inc.,96.97,108.08
-MLTX,MoonLake Immunotherapeutics,13.51,13.69
-MNTS,Momentus Inc,2.48,2.58
-NERV,Minerva Neurosciences  Inc,2.63,2.78
-NMP,NMP Acquisition Corp.,10.45,10.49
-NTSK,Netskope  Inc.,26.52,28.64
-OACC,Oaktree Acquisition III Life Sciences Corp,10.73,10.75
-ORIQU,Origin Investment I Units,10.47,10.51
-PDD,PDD Holdings Inc. ADR,86.0,88.16
-PECEU,Peace Acquisition Units,10.43,10.51
-PRLD,Prelude Therapeutics Incorporated,4.14,4.61
-QSEAU,Quartzsea Acquisition Units,11.0,11.5
-RILYG,BRC Group Holdings 5 00 Senior Notes due 2026,24.89,25.03
-ROIV,Roivant Sciences Ltd,41.85,44.57
-RSVR,Reservoir Media Inc,10.44,10.98
-SAIL,SailPoint  Inc.,22.39,23.91
-STKS,One Group Hospitality Inc,1.18,1.24
-STOK,Stoke Therapeutics  Inc.,27.76,37.11
-SWIM,Latham Group Inc,8.41,8.57
-TARA,Protara Therapeutics Inc,2.62,3.08
-TMTS,Spartacus Acquisition Corp II,10.03,10.04
-UYSC,UY Scuti Acquisition Corp.,11.04,11.07
-VOR,Vor Biopharma Inc.,20.91,21.34
-VRSN,VeriSign  Inc.,318.03,323.26
-VRXA,Veraxa Biotech AG,1.26,1.82
-WSTNU,Westin Acquisition Units,10.5,25.3
-WTW,Willis Towers Watson Public Limited Company,338.13,356.16
-ZKPU,Lafayette Digital Acquisition I Units,10.18,10.4
+AIFU,AIFU Inc.,11.33,11.66
+ARGX,argenx SE ADR,986.35,1149.82
+BEAG,Bold Eagle Acquisition Corp,10.63,10.67
+CGCFU,Cartesian Growth IV Units,9.92,10.01
+FGCPP,FG Communities Holdings 8 00 Cumulative Pref Shs,27.38,34.34
+FXACU,FortuneX Acquisition Units,10.16,10.36
+GPATU,GP Act III Acquisition Units,11.5,11.53
+GRAN,Grande Group Ltd,1.35,1.5
+GSRFU,GSR IV Acquisition Units,10.6,11.0
+GUACU,Berto Acquisition II Units,10.04,10.14
+HACQU,HCM IV Acquisition Units,10.11,10.15
+HBANP,Huntington Bancshares 4.500 Depositary Shares Rep Perp Prf Shs Series H,15.3,15.99
+HHS,Harte Hanks Inc,4.03,4.43
+HVMCU,Highview Merger Units,10.36,10.37
+JEM,707 Cayman Holdings Ltd,3.18,22.35
+KRAQ,KRAKacquisition Corp,10.04,10.06
+LAFAU,LaFayette Acquisition Units,10.28,10.41
+LGCL,Lucas GC Ltd,1.63,1.42
+LXEH,Lixiang Education Holding Co Ltd ADR,1.5,1.5
+MESH,Meshflow Acquisition Corp,10.14,10.15
+MESHU,Meshflow Acquisition Units,10.19,10.19
+MEVOU,M Evo Global Acquisition II Units,10.34,10.35
+MNOV,MediciNova Inc,1.59,1.72
+NMP,NMP Acquisition Corp.,10.47,10.49
+NWL,Newell Brands Inc,5.96,7.01
+OSPR,Osprey Acquisition Corp. III,9.83,9.84
+PBHC,Pathfinder Bancorp Inc (MARYLAND),17.24,17.26
+PECEU,Peace Acquisition Units,10.43,10.43
+PMTR,Perimeter Acquisition I Corp,10.5,10.51
+QUMSU,Quantumsphere Acquisition Units,10.4,10.88
+RDAG,Republic Digital Acquisition Co,10.52,10.54
+RNGTU,Range Capital Acquisition II Units,10.46,10.71
+SHOTU,RMG ML Sports Holdings Units,10.08,10.23
+SSAC,Spacsphere Acquisition Corp,10.21,10.21
+STRRP,Star Equity Holdings 10 Cumulative Perpetual Prf Shs Series A,9.32,9.52
+TCBS,Texas Community Bancshares Inc,17.77,18.32
+TECH,Bio-Techne Corporation,72.84,72.99
+TLACU,Three Lions Acquisition Units,9.99,10.0
+TWLVU,Twelve Seas Investment III Units,10.19,10.2
+UYSC,UY Scuti Acquisition Corp.,11.04,11.09
+VGAS,Verde Clean Fuels  Inc.,1.01,2.99
+WOK,WORK Medical Technology Group Ltd,1.37,1.37
+ZEO,Zeo Energy Corp.,0.29,0.31
