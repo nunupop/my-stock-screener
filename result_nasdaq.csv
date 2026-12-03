@@ -1,44 +1,93 @@
 ﻿종목코드,종목명,진입가,오늘종가
-AIFU,AIFU Inc.,11.33,11.66
-ARGX,argenx SE ADR,986.35,1149.82
-BEAG,Bold Eagle Acquisition Corp,10.63,10.67
-CGCFU,Cartesian Growth IV Units,9.92,10.01
-FGCPP,FG Communities Holdings 8 00 Cumulative Pref Shs,27.38,34.34
-FXACU,FortuneX Acquisition Units,10.16,10.36
-GPATU,GP Act III Acquisition Units,11.5,11.53
-GRAN,Grande Group Ltd,1.35,1.5
-GSRFU,GSR IV Acquisition Units,10.6,11.0
-GUACU,Berto Acquisition II Units,10.04,10.14
-HACQU,HCM IV Acquisition Units,10.11,10.15
-HBANP,Huntington Bancshares 4.500 Depositary Shares Rep Perp Prf Shs Series H,15.3,15.99
+AAPG,Ascentage Pharma Group International ADR,15.5,17.3
+AGXI,Ace Green Holdings Inc,9.5,36.13
+AIFU,AIFU Inc.,11.33,11.29
+ALEC,Alector  Inc.,2.73,3.28
+AOUT,American Outdoor Brands Inc,19.4,20.58
+APACU,StoneBridge Acquisition II Units,10.45,10.48
+APXTU,Apex Treasury Units,10.29,10.33
+ARCLU,ARC Group Acquisition I Units,10.25,10.3
+ARDX,Ardelyx  Inc.,3.29,3.7
+BACC,Blue Acquisition Corp.,10.5,10.51
+BCCQ,Bleichroeder Acquisition Corp III,10.02,10.03
+BEAG,Bold Eagle Acquisition Corp,10.65,10.66
+BIIB,Biogen Inc.,269.11,308.25
+BLRK,Bluerock Acquisition Corp,10.16,10.17
+BPAC,Blueport Acquisition Ltd,10.32,10.33
+CBIO,Crescent Biopharma  Inc.,14.76,23.27
+CDXS,Codexis  Inc.,1.31,1.37
+CEPO,Cantor Equity Partners I Inc,10.84,10.85
+CHAR,Charlton Aria Acquisition Corp,11.0,11.04
+CHKP,Check Point Software Technologies Ltd.,163.77,176.28
+COCP,Cocrystal Pharma Inc,1.11,1.18
+CRAC,Crown Reserve Acquisition Corp. I,10.31,10.36
+CRAQ,Cal Redwood Acquisition Corp.,10.48,10.5
+CRWD,CrowdStrike Holdings  Inc.,268.02,271.62
+CSPI,CSP Inc,7.91,8.72
+CVLT,Commvault Systems  Inc.,172.55,174.48
+DMRA,Damora Therapeutics Inc,25.12,27.99
+ELUT,Elutia Inc,0.93,1.01
+FSHP,Flag Ship Acquisition Corp,11.4,11.43
+GDYN,Grid Dynamics Holdings  Inc.,14.12,14.72
+GSHRU,Gesher Acquisition II Units,10.61,10.8
+GTEN,Gores Holdings X Inc,10.46,10.5
+GTIM,Good Times Restaurants Inc,1.33,1.35
+HCAC,Hall Chadwick Acquisition Corp,10.28,10.32
+HCACU,Hall Chadwick Acquisition Units,10.57,10.55
 HHS,Harte Hanks Inc,4.03,4.43
-HVMCU,Highview Merger Units,10.36,10.37
-JEM,707 Cayman Holdings Ltd,3.18,22.35
-KRAQ,KRAKacquisition Corp,10.04,10.06
-LAFAU,LaFayette Acquisition Units,10.28,10.41
-LGCL,Lucas GC Ltd,1.63,1.42
-LXEH,Lixiang Education Holding Co Ltd ADR,1.5,1.5
-MESH,Meshflow Acquisition Corp,10.14,10.15
-MESHU,Meshflow Acquisition Units,10.19,10.19
-MEVOU,M Evo Global Acquisition II Units,10.34,10.35
-MNOV,MediciNova Inc,1.59,1.72
-NMP,NMP Acquisition Corp.,10.47,10.49
-NWL,Newell Brands Inc,5.96,7.01
-OSPR,Osprey Acquisition Corp. III,9.83,9.84
-PBHC,Pathfinder Bancorp Inc (MARYLAND),17.24,17.26
-PECEU,Peace Acquisition Units,10.43,10.43
-PMTR,Perimeter Acquisition I Corp,10.5,10.51
-QUMSU,Quantumsphere Acquisition Units,10.4,10.88
-RDAG,Republic Digital Acquisition Co,10.52,10.54
-RNGTU,Range Capital Acquisition II Units,10.46,10.71
-SHOTU,RMG ML Sports Holdings Units,10.08,10.23
-SSAC,Spacsphere Acquisition Corp,10.21,10.21
-STRRP,Star Equity Holdings 10 Cumulative Perpetual Prf Shs Series A,9.32,9.52
-TCBS,Texas Community Bancshares Inc,17.77,18.32
-TECH,Bio-Techne Corporation,72.84,72.99
-TLACU,Three Lions Acquisition Units,9.99,10.0
-TWLVU,Twelve Seas Investment III Units,10.19,10.2
+IACO,Idea Acquisition Corp,10.03,10.06
+ICCC,ImmuCell Corp,11.47,12.82
+IEAGU,Infinite Eagle Acquisition Units,10.25,10.3
+IMRN,Immuron Ltd ADR,0.95,0.95
+IRD,Opus Genetics Inc,4.43,4.75
+ITHA,ITHAX Acquisition Corp III,10.12,10.14
+KBONU,Karbon Capital Partners Units,10.24,10.26
+KRAQU,KRAKacquisition Units,10.13,10.14
+LBGJ,Li Bang International Corporation Inc,1.93,2.18
+LEXX,Lexaria Bioscience Corp,4.68,5.31
+LSCC,Lattice Semiconductor Corporation,122.77,143.97
+LWAC,LightWave Acquisition Corp,10.42,10.43
+LXEH,Lixiang Education Holding Co Ltd ADR,1.5,1.51
+MESHU,Meshflow Acquisition Units,10.19,10.21
+MEVO,M Evo Global Acquisition Corp II,10.06,10.08
+MLCI,Mount Logan Capital Inc,3.59,3.85
+MMTX,Miluna Acquisition Corp,10.3,10.37
+NBRG,Newbridge Acquisition Limited,10.18,10.19
+NRC,NRC Health,27.07,27.17
+NTSK,Netskope  Inc.,26.52,37.03
+NWL,Newell Brands Inc,5.96,6.68
+ONCHU,1RT Acquisition Units,10.47,10.48
+PALO,Paloma Acquisition Corp I,10.04,10.05
+PANW,Palo Alto Networks  Inc.,401.7,461.91
+PCAP,ProCap Acquisition Corp,10.47,10.48
+PGAC,Pantages Capital Acquisition Corporation,10.89,10.97
+PLUS,ePlus inc.,97.71,103.56
+POLEU,Andretti Acquisition II Units,10.81,10.84
+QNT,Quantinuum Inc,43.0,56.15
+QSEA,Quartzsea Acquisition Corp,10.8,10.81
+RDAG,Republic Digital Acquisition Co,10.52,10.53
+RDI,Reading International Inc Class A,1.96,2.0
+RDWR,Radware Ltd.,37.16,40.7
+SAIC,Science Applications International Corp,152.91,169.18
+SAIL,SailPoint  Inc.,22.87,27.46
+SCAT,Southern Cross Acquisition II Corp.,9.95,10.0
+SMXT,SolarMax Technology  Inc.,4.86,8.11
+SPWH,Sportsman's Warehouse Holdings Inc,1.28,1.41
+STRRP,Star Equity Holdings 10 Cumulative Perpetual Prf Shs Series A,9.32,9.82
+SVAQ,Silicon Valley Acquisition Corp,10.23,10.61
+SWIM,Latham Group Inc,8.41,8.74
+TACH,Titan Acquisition Corp,10.61,10.62
+TENB,Tenable Holdings  Inc,51.78,55.97
+TLACU,Three Lions Acquisition Units,9.99,10.02
+TOP,TOP Financial Group Limited,17.45,17.5
+TVGN,Tevogen Inc,6.81,9.79
+TYRA,Tyra Biosciences  Inc.,22.33,25.1
 UYSC,UY Scuti Acquisition Corp.,11.04,11.09
-VGAS,Verde Clean Fuels  Inc.,1.01,2.99
-WOK,WORK Medical Technology Group Ltd,1.37,1.37
-ZEO,Zeo Energy Corp.,0.29,0.31
+VC,Visteon Corporation,84.1,91.74
+VOR,Vor Biopharma Inc.,20.91,21.64
+VRNS,Varonis Systems  Inc.,49.42,50.02
+WLCOU,Wilco 63 Units,9.95,9.98
+WNW,Meiwu Technology Co Ltd,2.22,2.45
+WSBK,Winchester Bancorp Inc,13.89,13.87
+WSTNU,Westin Acquisition Units,11.51,27.26
+XCBE,X3 Acquisition Corp Ltd,10.07,10.08
