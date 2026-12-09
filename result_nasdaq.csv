@@ -1,62 +1,66 @@
 ﻿종목코드,종목명,진입가,오늘종가
-AACO,Abony Acquisition Corp I,10.05,10.06
-ACGC,ACP Holdings Acquisition Corp,10.16,10.17
-ACGCU,ACP Holdings Acquisition Units,10.27,10.5
-AGXI,Ace Green Holdings Inc,9.5,130.0
-APUR,Aperture AC,10.12,10.13
-BHFAM,Brighthouse Financial DS rep 1 1 000 4 625 Cum Prf Shs Series D,9.55,9.97
-BIDWU,Tribeca Strategic Acquisition Units,10.26,10.5
-BIXI,Bitcoin Infrastructure Acquisition Corp Ltd,10.17,10.19
-BIXIU,Bitcoin Infrastructure Acquisition Units,10.21,10.25
-BLZR,Trailblazer Acquisition Corp.,10.31,10.33
-BOLD,Boundless Bio  Inc.,2.55,2.74
-CAE,CAE Inc.,28.22,28.91
-CGCFU,Cartesian Growth IV Units,9.92,10.0
-CRAQ,Cal Redwood Acquisition Corp.,10.49,10.5
-DCBO,Docebo Inc.,32.91,34.42
-DMRA,Damora Therapeutics Inc,26.07,27.06
-DNMXU,Dynamix III Units,10.2,10.35
-FGII,FG Imperii Acquisition Corp,10.11,10.13
-FLYW,Flywire Corporation,23.74,23.93
-IACOU,Idea Acquisition Units,10.08,10.12
-IACQ,Irenic Acquisition Corp,9.96,10.0
-ICCM,Icecure Medical Ltd,1.03,1.24
-IEAG,Infinite Eagle Acquisition Corp,10.13,10.1
+AACP,Apogee Acquisition Corp,10.15,10.16
+AGXI,Ace Green Holdings Inc,9.5,75.0
+AIFU,AIFU Inc.,11.41,12.71
+ALLT,Allot Ltd,9.25,9.16
+APP,AppLovin Corporation,427.82,433.38
+ARKR,Ark Restaurants Corp,5.01,5.06
+BIXIU,Bitcoin Infrastructure Acquisition Units,10.21,10.45
+CAII,Collective Acquisition Corp. II,10.07,10.11
+CASY,Casey's General Stores  Inc.,715.02,720.5
+CEPF,Cantor Equity Partners IV  Inc.,10.35,10.36
+CEPO,Cantor Equity Partners I Inc,10.85,10.86
+CGCFU,Cartesian Growth IV Units,10.01,10.1
+CHAR,Charlton Aria Acquisition Corp,11.05,11.11
+CHKP,Check Point Software Technologies Ltd.,169.06,181.46
+CHTR,Charter Communications  Inc.,153.87,178.39
+CMCSA,Comcast Corporation,26.08,27.31
+DMII,Drugs Made In America Acquisition II Corp.,10.26,10.29
+DNMX,Dynamix Corp III,10.16,10.19
+DNMXU,Dynamix III Units,10.2,10.25
+DWSN,Dawson Geophysical Co,2.07,2.1
+ELUT,Elutia Inc,0.94,1.0
+EML,Eastern Company,32.29,34.0
+ENSG,The Ensign Group  Inc.,188.41,193.6
+ETS,Elite Express Holding Inc.,1.97,2.11
+EXTR,Extreme Networks  Inc.,27.6,30.59
+FAMI,Farmmi Inc,0.12,0.38
+FMACU,Future Money Acquisition Units,10.21,10.3
+GSHR,Gesher Acquisition II Corp,10.68,10.68
 INAC,Indigo Acquisition Corp,10.47,10.48
-INDP,Indaptus Therapeutics Inc,3.5,4.2
-IPM,Intelligent Protection Management Corp,1.75,1.96
-IRD,Opus Genetics Inc,4.45,4.69
-JF,J and Friends Holdings Limited ADR,1.02,1.08
-JLHL,Julong Holding Limited,7.1,9.42
-LPCV,Launchpad Cadenza Acquisition Corp I,10.13,10.15
-LSCC,Lattice Semiconductor Corporation,122.77,139.93
-LWACU,Lightwave Acquisition Units,10.42,10.5
-MAAS,Maase Inc.,12.42,14.69
-METCI,Ramaco Resources 8 250 Senior Notes due 2030,24.8,24.89
-MGNI,Magnite  Inc.,29.34,30.25
-MUZEU,Muzero Acquisition Units,10.4,10.41
-NTSK,Netskope  Inc.,28.64,34.96
-OBIO,Orchestra Biomed Holdings Inc,7.46,8.78
-OTGA,OTG Acquisition Corp. I,10.33,10.35
-OTGAU,OTG Acquisition I Units,10.39,10.4
+INDP,Indaptus Therapeutics Inc,3.5,3.75
+IPM,Intelligent Protection Management Corp,1.75,1.9
+IRD,Opus Genetics Inc,4.56,4.83
+ITHA,ITHAX Acquisition Corp III,10.13,10.16
+JLHL,Julong Holding Limited,7.1,9.23
+LCCC,Lakeshore Acquisition III Corp.,10.68,10.75
+LUNG,Pulmonx Corporation,3.16,3.42
+LWACU,Lightwave Acquisition Units,10.42,10.58
+MLAA,Mountain Lake Acquisition Corp II,10.09,10.1
+MLAAU,Mountain Lake Acquisition II Units,10.08,10.11
+MTAKU,Market Technology Acquisition Units,9.98,9.99
+MUZE,Muzero Acquisition Corp,10.06,10.09
+NDAQ,Nasdaq Inc,111.29,116.02
+ONC,BeOne Medicines AG ADR,430.26,448.76
+OPTH,Optimi Health Corp,3.04,3.09
 OYSE,Oyster Enterprises II Acquisition Corp,10.49,10.5
-PACHU,Pioneer Acquisition I Units,10.5,10.63
-PBHC,Pathfinder Bancorp Inc (MARYLAND),17.24,19.12
-PTGX,Protagonist Therapeutics  Inc.,144.85,144.62
-QUIK,Quicklogic Corp,9.91,10.5
-RACD,Research Alliance Corporation IV,10.44,10.63
-RARE,Ultragenyx Pharmaceutical Inc.,18.35,19.27
-RIBB,Ribbon Acquisition Corp,9.25,10.01
-SDHI,Siddhi Acquisition Corp,10.66,10.68
-SGHT,Sight Sciences  Inc.,11.37,12.31
-SHOTU,RMG ML Sports Holdings Units,10.11,10.27
-SILC,Silicom Ltd,44.16,45.36
-STFS,Star Fashion Culture Holdings Ltd,5.65,5.97
-TAVI,Tavia Acquisition Corp,10.87,10.89
-TDAC,Translational Development Acquisition Corp,10.92,10.94
-TVAIU,Thayer Ventures Acquisition II Units,10.49,10.5
-TZOO,Travelzoo,5.34,5.75
-UZX,Linkage Global Inc,1.1,2.09
-VEEA,Veea Inc,6.36,7.19
-WDFC,WD-40 Company,233.0,233.13
-XCBE,X3 Acquisition Corp Ltd,10.07,10.1
+PAAC,Proem Acquisition Corp I,10.09,10.1
+PACH,Pioneer Acquisition I Corp,10.44,10.45
+PGAC,Pantages Capital Acquisition Corporation,10.89,10.98
+PONO,Pono Capital Four Inc,10.1,10.12
+QNST,QuinStreet Inc,20.66,22.1
+QUMS,Quantumsphere Acquisition Corporation,10.45,10.46
+RFAM,RF Acquisition Corp III,10.05,10.06
+RPD,Rapid7  Inc.,17.68,19.35
+RUSHA,Rush Enterprises  Inc. Class A,46.56,48.83
+SAIL,SailPoint  Inc.,23.91,26.19
+SCAT,Southern Cross Acquisition II Corp.,9.96,9.98
+SCII,SC II Acquisition Corp,10.26,10.27
+SDHI,Siddhi Acquisition Corp,10.68,10.69
+SILC,Silicom Ltd,44.16,42.65
+SMXT,SolarMax Technology  Inc.,8.02,8.3
+SPEGU,Silver Pegasus Acquisition Units,10.6,10.65
+SZZL,Sizzle Acquisition Corp II,10.57,10.6
+TAVI,Tavia Acquisition Corp,10.87,10.9
+UZX,Linkage Global Inc,1.1,2.29
+VANI,Vivani Medical Inc,1.39,1.46
