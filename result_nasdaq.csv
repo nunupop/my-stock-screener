@@ -1,64 +1,51 @@
 ﻿종목코드,종목명,진입가,오늘종가
-AAME,Atlantic American Corp,1.3,1.46
-AAON,AAON  Inc.,83.12,89.95
-ACGCU,ACP Holdings Acquisition Units,10.27,11.2
-ATLQU,JAB Acquisition I Units,10.2,10.23
-ATTT,Atlas Trinity Tech Limited,2.51,2.99
-AUBN,Auburn National Bancorporation Inc,26.46,26.95
-AVAV,AeroVironment  Inc.,134.88,140.05
-BATRK,Liberty Media Liberty Braves Ord Shs Series C,54.99,57.19
-BHFAN,Brighthouse Financial 1000 DS Repstg Non Cum Pfd Ser C,10.54,10.92
-BIXIU,Bitcoin Infrastructure Acquisition Units,10.21,10.39
-BOLD,Boundless Bio  Inc.,2.68,2.75
-CAQUU,Cambridge Acquisition Units,10.07,10.15
-CASY,Casey's General Stores  Inc.,715.02,737.91
-CATL,Catalyst Acquisition Corp,9.82,9.84
-CHEF,The Chefs' Warehouse  Inc.,108.18,108.94
-CMTV,Community Bancorp.,49.63,50.73
-COCP,Cocrystal Pharma Inc,1.15,1.16
-CZR,Caesars Entertainment Inc,29.39,29.52
-DRDBU,Roman DBDR Acquisition II Units,10.78,10.8
-DTSS,Datasea Intelligent Technology Ltd,0.7,1.14
-ELUT,Elutia Inc,1.0,1.02
-ENSG,The Ensign Group  Inc.,188.41,192.84
-FAMI,Farmmi Inc,0.12,2.25
-FULC,Fulcrum Therapeutics  Inc.,3.88,3.93
-FWONA,Liberty Media Formula One Ord Shs Series A,106.31,109.7
-HCACU,Hall Chadwick Acquisition Units,10.59,11.87
-INDP,Indaptus Therapeutics Inc,3.5,3.82
-IRD,Opus Genetics Inc,4.66,5.04
-KTWOU,K2 Capital Acquisition Units,10.26,10.4
-LPCV,Launchpad Cadenza Acquisition Corp I,10.13,10.15
-MBX,MBX Biosciences  Inc.,64.11,80.38
+ALPXU,Alpex Acquisition Units,10.2,10.22
+ATLQU,JAB Acquisition I Units,10.2,10.25
+ATTT,Atlas Trinity Tech Limited,2.45,3.53
+AVAV,AeroVironment  Inc.,134.88,139.84
+AXNX,Axonex AI Group Limited,1.13,1.16
+BANL,CBL International Ltd,5.99,6.12
+BIOA,BioAge Labs  Inc.,6.13,6.77
+BMHL,Bluemount Holdings Ltd,3.47,3.85
+CGCFU,Cartesian Growth IV Units,10.01,10.16
+CMTV,Community Bancorp.,49.63,51.73
+CNEY,CN Energy Group Inc,0.55,2.17
+CRAC,Crown Reserve Acquisition Corp. I,10.36,10.37
+CSBR,Champions Oncology Inc,4.84,4.72
+DHAI,DIH Holding US Inc,0.0,0.0
+DMAA,Drugs Made In America Acquisition Corp.,10.92,10.93
+DMIIU,Drugs Made In America Acquisition II Units,10.26,10.33
+DNMX,Dynamix Corp III,10.16,10.2
+FEIM,Frequency Electronics Inc,71.78,78.63
+FRHC,Freedom Holding Corp,187.3,189.17
+FWACU,Futurewave Acquisition Units,10.13,10.2
+FWONA,Liberty Media Formula One Ord Shs Series A,106.31,108.62
+FWONK,Liberty Media Formula One Ord Shs Series C,111.17,111.7
+GOODO,Gladstone Commercial 6 00 Cum Red Prf Shs Series G,18.15,18.2
+HCACU,Hall Chadwick Acquisition Units,10.59,12.19
+INDP,Indaptus Therapeutics Inc,3.5,3.9
+JZ,Jianzhi Education Technology Group Co Ltd ADR,1.48,2.16
+KEQU,Kewaunee Scientific Corp,35.94,36.4
+KTWOU,K2 Capital Acquisition Units,10.26,10.31
+LWAC,LightWave Acquisition Corp,10.43,10.44
+MAAS,Maase Inc.,14.47,15.5
+MBX,MBX Biosciences  Inc.,64.11,82.95
 MCGA,Yorkville Acquisition Corp.,10.45,10.46
-MDGL,Madrigal Pharmaceuticals  Inc.,446.58,468.16
-MLAAU,Mountain Lake Acquisition II Units,10.08,10.13
-MRCOU,Mercator Acquisition Units,10.0,10.06
-NAVN,Navan  Inc.,29.66,33.84
-NCO,Southern Cross Acquisition I Corp,10.0,10.01
-NPACU,New Providence Acquisition III Units,10.6,10.65
-OHACU,Oceanhawk Acquisition Units,10.3,10.9
-OMEX,Odyssey Marine Exploration Inc,10.6,12.7
-ONC,BeOne Medicines AG ADR,436.34,449.35
-OYSE,Oyster Enterprises II Acquisition Corp,10.49,10.5
-PLCIU,Pelican Acquisition II Units,10.03,10.15
-PONOU,Pono Capital Four Units,10.36,10.4
-PPIH,Perma-Pipe International Holdings Inc,29.97,33.11
-PRCH,Porch Group  Inc.,22.25,23.87
-QNST,QuinStreet Inc,20.66,22.45
-RAVE,Rave Restaurant Group Inc,2.22,2.23
-RILYG,BRC Group Holdings 5 00 Senior Notes due 2026,25.07,25.08
-RUSHA,Rush Enterprises  Inc. Class A,47.36,49.15
-SMXT,SolarMax Technology  Inc.,8.04,8.28
-SPEGU,Silver Pegasus Acquisition Units,10.6,11.1
-SPWH,Sportsman's Warehouse Holdings Inc,1.36,1.63
-SWIM,Latham Group Inc,8.83,8.96
-TLWR,Talawar Tx Inc.,10.49,10.57
-TRLN,Treeline Biosciences  Inc.,24.85,29.6
-TRVG,Trivago NV ADR,4.86,5.42
-UZX,Linkage Global Inc,1.1,2.5
-VKTX,Viking Therapeutics  Inc.,34.63,34.95
-VRNS,Varonis Systems  Inc.,49.66,50.0
-XBIT,XBiotech Inc,2.25,2.31
-XHG,XChange TEC.INC ADR,4.07,7.92
-YB,Yuanbao Inc ADR,11.74,12.58
+MIACU,Meridian3 Industrials Acquisition Units,10.0,10.33
+NAVN,Navan  Inc.,30.18,31.49
+NCOOU,Southern Cross Acquisition I Units,10.1,10.35
+NPACU,New Providence Acquisition III Units,10.6,10.6
+PAXGU,Pine Tree Acquisition Units,10.11,10.3
+PPIH,Perma-Pipe International Holdings Inc,29.97,33.16
+PRCH,Porch Group  Inc.,22.25,23.47
+RNAQ,Rainier Acquisition Corp,10.02,10.05
+RNAQU,Rainier Acquisition Units,10.14,10.25
+SCATU,Southern Cross Acquisition II Units,10.09,10.1
+SPEG,Silver Pegasus Acquisition Corp.,10.5,10.52
+STFS,Star Fashion Culture Holdings Ltd,5.78,5.77
+VHCPU,Vine Hill Capital Investment II Units,10.19,10.2
+VKTX,Viking Therapeutics  Inc.,34.63,40.39
+VNDA,Vanda Pharmaceuticals Inc,4.45,5.62
+XHLD,TEN Holdings Inc,1.0,1.05
+YICC,Yorkville International Capital Corp,9.89,9.9
+YSXT,YSX Tech Co Ltd,1.39,3.34
