@@ -1,51 +1,83 @@
 ﻿종목코드,종목명,진입가,오늘종가
-ALPXU,Alpex Acquisition Units,10.2,10.22
-ATLQU,JAB Acquisition I Units,10.2,10.25
-ATTT,Atlas Trinity Tech Limited,2.45,3.53
-AVAV,AeroVironment  Inc.,134.88,139.84
-AXNX,Axonex AI Group Limited,1.13,1.16
-BANL,CBL International Ltd,5.99,6.12
-BIOA,BioAge Labs  Inc.,6.13,6.77
-BMHL,Bluemount Holdings Ltd,3.47,3.85
-CGCFU,Cartesian Growth IV Units,10.01,10.16
-CMTV,Community Bancorp.,49.63,51.73
-CNEY,CN Energy Group Inc,0.55,2.17
-CRAC,Crown Reserve Acquisition Corp. I,10.36,10.37
-CSBR,Champions Oncology Inc,4.84,4.72
+AACP,Apogee Acquisition Corp,10.16,10.17
+ACGC,ACP Holdings Acquisition Corp,10.17,10.18
+ACGCU,ACP Holdings Acquisition Units,10.27,12.5
+AESPU,Aeon Acquisition I Units,10.3,10.4
+ALKS,Alkermes Plc,53.15,53.45
+ALPXU,Alpex Acquisition Units,10.2,10.19
+APEI,American Public Education  Inc.,43.38,45.06
+APXT,Apex Treasury Corporation,10.23,10.24
+ARTV,Artiva Biotherapeutics Inc,4.22,4.62
+ATLQU,JAB Acquisition I Units,10.2,10.23
+ATRO,Astronics Corporation,65.11,70.1
+BATRA,Liberty Media Liberty Braves Ord Shs  Series A,59.29,61.92
+BBNX,Beta Bionics  Inc.,17.81,20.72
+BEAG,Bold Eagle Acquisition Corp,10.69,10.75
+BIOA,BioAge Labs  Inc.,6.13,7.29
+BLIV,Belive Holdings,3.06,3.58
+BPAC,Blueport Acquisition Ltd,10.33,10.36
+BREZ,Breeze Acquisition Corp II,10.13,10.16
+CAMP,CAMP4 Therapeutics Corp,4.82,4.89
+CAQ,Cambridge Acquisition Corp,10.06,10.08
+CAQUU,Cambridge Acquisition Units,10.07,10.21
+CHEF,The Chefs' Warehouse  Inc.,108.25,109.22
+CMTV,Community Bancorp.,49.63,51.58
+CRAC,Crown Reserve Acquisition Corp. I,10.36,10.38
+CSBR,Champions Oncology Inc,4.84,5.24
+DDI,DoubleDown Interactive Co Ltd ADR,15.77,16.15
+DH,Definitive Healthcare Corp,1.49,1.59
 DHAI,DIH Holding US Inc,0.0,0.0
-DMAA,Drugs Made In America Acquisition Corp.,10.92,10.93
-DMIIU,Drugs Made In America Acquisition II Units,10.26,10.33
-DNMX,Dynamix Corp III,10.16,10.2
-FEIM,Frequency Electronics Inc,71.78,78.63
-FRHC,Freedom Holding Corp,187.3,189.17
-FWACU,Futurewave Acquisition Units,10.13,10.2
-FWONA,Liberty Media Formula One Ord Shs Series A,106.31,108.62
-FWONK,Liberty Media Formula One Ord Shs Series C,111.17,111.7
-GOODO,Gladstone Commercial 6 00 Cum Red Prf Shs Series G,18.15,18.2
-HCACU,Hall Chadwick Acquisition Units,10.59,12.19
-INDP,Indaptus Therapeutics Inc,3.5,3.9
-JZ,Jianzhi Education Technology Group Co Ltd ADR,1.48,2.16
-KEQU,Kewaunee Scientific Corp,35.94,36.4
-KTWOU,K2 Capital Acquisition Units,10.26,10.31
-LWAC,LightWave Acquisition Corp,10.43,10.44
-MAAS,Maase Inc.,14.47,15.5
-MBX,MBX Biosciences  Inc.,64.11,82.95
-MCGA,Yorkville Acquisition Corp.,10.45,10.46
-MIACU,Meridian3 Industrials Acquisition Units,10.0,10.33
-NAVN,Navan  Inc.,30.18,31.49
-NCOOU,Southern Cross Acquisition I Units,10.1,10.35
-NPACU,New Providence Acquisition III Units,10.6,10.6
-PAXGU,Pine Tree Acquisition Units,10.11,10.3
-PPIH,Perma-Pipe International Holdings Inc,29.97,33.16
-PRCH,Porch Group  Inc.,22.25,23.47
+DMII,Drugs Made In America Acquisition II Corp.,10.28,10.3
+DMIIU,Drugs Made In America Acquisition II Units,10.26,10.3
+DNMX,Dynamix Corp III,10.18,10.2
+DRDBU,Roman DBDR Acquisition II Units,10.78,11.9
+ENSG,The Ensign Group  Inc.,193.42,196.19
+ETS,Elite Express Holding Inc.,1.97,2.4
+FISN,Deep Fission  Inc,4.0,5.1
+FULC,Fulcrum Therapeutics  Inc.,3.89,3.89
+HAVA,Harvard Ave Acquisition Corp,10.32,10.35
+HUIZ,Huize Holding Ltd ADR,2.57,2.66
+HVMCU,Highview Merger Units,10.45,10.49
+IBAC,IB Acquisition Corp,10.88,10.9
+INDP,Indaptus Therapeutics Inc,3.5,4.01
+JOYY,Joyy Inc ADR,81.49,83.95
+KRAQ,KRAKacquisition Corp,10.06,10.07
+KTWOU,K2 Capital Acquisition Units,10.26,10.83
+KVHI,KVH Industries Inc,7.42,7.65
+LX,LexinFintech Holdings Ltd. ADR,0.69,0.78
+MAAS,Maase Inc.,14.47,15.17
+MBX,MBX Biosciences  Inc.,64.11,78.91
+MCGA,Yorkville Acquisition Corp.,10.45,10.47
+MGRT,Mega Fortune Co Ltd,156.0,170.61
+MIAC,Meridian3 Industrials Acquisition Corp,9.85,9.86
+MLAB,Mesa Laboratories  Inc.,145.63,150.82
+MMYT,MakeMyTrip Limited,53.24,60.2
+NAVN,Navan  Inc.,30.18,32.21
+PLYX,Polaryx Therapeutics  Inc,1.95,2.06
+PONO,Pono Capital Four Inc,10.11,10.12
+PPIH,Perma-Pipe International Holdings Inc,29.71,32.63
+PRCH,Porch Group  Inc.,22.25,23.39
+PSMT,PriceSmart  Inc.,177.15,180.81
+QFIN,Qfin Holdings  Inc. ADR,5.61,6.04
+QUMSU,Quantumsphere Acquisition Units,10.88,11.45
+RGCO,RGC Resources Inc,23.83,25.36
 RNAQ,Rainier Acquisition Corp,10.02,10.05
-RNAQU,Rainier Acquisition Units,10.14,10.25
-SCATU,Southern Cross Acquisition II Units,10.09,10.1
-SPEG,Silver Pegasus Acquisition Corp.,10.5,10.52
-STFS,Star Fashion Culture Holdings Ltd,5.78,5.77
-VHCPU,Vine Hill Capital Investment II Units,10.19,10.2
-VKTX,Viking Therapeutics  Inc.,34.63,40.39
-VNDA,Vanda Pharmaceuticals Inc,4.45,5.62
-XHLD,TEN Holdings Inc,1.0,1.05
-YICC,Yorkville International Capital Corp,9.89,9.9
-YSXT,YSX Tech Co Ltd,1.39,3.34
+SCII,SC II Acquisition Corp,10.26,10.3
+SGHT,Sight Sciences  Inc.,12.88,13.09
+SHOP,Shopify Inc.,157.49,161.28
+SMID,Smith-Midland Corp,26.16,27.8
+SPCX,Space Exploration Technologies Corp,143.5,144.76
+SWIM,Latham Group Inc,8.93,9.37
+SZZLU,Sizzle Acquisition II Units,10.55,10.76
+TLNC,Talon Capital Corp.,10.31,10.32
+TRLN,Treeline Biosciences  Inc.,24.85,31.01
+TRON,TRON Inc,1.58,1.64
+ULCC,Frontier Group Holdings  Inc.,8.58,9.17
+VKTX,Viking Therapeutics  Inc.,34.63,38.15
+VNDA,Vanda Pharmaceuticals Inc,4.45,5.82
+VOR,Vor Biopharma Inc.,22.84,23.96
+WSTN,Westin Acquisition Corp,10.3,10.31
+XBIT,XBiotech Inc,2.25,2.3
+XHLD,TEN Holdings Inc,0.87,1.04
+XSLL,Xsolla SPAC 1,10.07,10.1
+YSXT,YSX Tech Co Ltd,1.39,2.96
