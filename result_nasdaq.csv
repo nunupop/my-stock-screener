@@ -1,71 +1,85 @@
 ﻿종목코드,종목명,진입가,오늘종가
-AEAQ,Activate Energy Acquisition Corp,10.17,10.19
-AESPU,Aeon Acquisition I Units,10.3,10.45
-ANNA,AleAnna Inc,2.38,2.5
-APEI,American Public Education  Inc.,43.38,46.26
-AVRX,NextCure Inc,8.67,20.15
-BBNX,Beta Bionics  Inc.,17.81,21.76
-BEAG,Bold Eagle Acquisition Corp,10.69,10.76
-BIYA,Baiya International Group Inc,1.29,1.89
-BLIV,Belive Holdings,3.06,4.19
+AACP,Apogee Acquisition Corp,10.16,10.17
+AAME,Atlantic American Corp,1.33,1.47
+ACGC,ACP Holdings Acquisition Corp,10.18,10.21
+ADAC,American Drive Acquisition Co,10.18,10.25
+ALKS,Alkermes Plc,53.15,53.39
+APXT,Apex Treasury Corporation,10.24,10.25
+AQST,Aquestive Therapeutics  Inc.,3.93,4.54
+ARCLU,ARC Group Acquisition I Units,10.3,10.35
+ATPC,Agape ATP Corp,1.49,1.55
+AVRX,NextCure Inc,8.67,23.41
+AXINU,Axiom Intelligence Acquisition 1 Units,10.55,10.74
+BBNX,Beta Bionics  Inc.,18.77,24.18
+BEAG,Bold Eagle Acquisition Corp,10.69,10.75
+BIXI,Bitcoin Infrastructure Acquisition Corp Ltd,10.19,10.22
+BIYA,Baiya International Group Inc,1.29,1.68
 BLRKU,Bluerock Acquisition Units,10.25,10.3
-BLUWU,Blue Water Acquisition III Units,10.5,10.91
-BRVE,Braveheart Bio  Inc.,28.12,34.26
-BRZE,Braze  Inc.,46.64,46.66
-CCII,Cohen Circle Acquisition Corp. II,10.4,10.4
-CNET,ZW Data Action Technologies Inc,0.96,1.0
-CRAC,Crown Reserve Acquisition Corp. I,10.36,10.39
-CSBR,Champions Oncology Inc,4.84,5.65
-CUVL,Clinuvel Pharmaceuticals Ltd ADR,5.19,5.48
-DMIIU,Drugs Made In America Acquisition II Units,10.26,10.29
-DMRA,Damora Therapeutics Inc,27.99,31.98
-DNMX,Dynamix Corp III,10.18,10.2
-DRDBU,Roman DBDR Acquisition II Units,10.78,11.2
-DSY,Big Tree Cloud Holdings Limited,3.31,3.32
-EPSM,Epsium Enterprise Ltd,1.02,1.05
-FSHP,Flag Ship Acquisition Corp,11.43,11.45
-GPACU,General Purpose Acquisition Units,10.23,10.25
-HCACU,Hall Chadwick Acquisition Units,10.59,12.5
-INAC,Indigo Acquisition Corp,10.48,10.49
-INDP,Indaptus Therapeutics Inc,4.2,4.8
-IRD,Opus Genetics Inc,4.75,5.74
-LPCV,Launchpad Cadenza Acquisition Corp I,10.15,10.18
-LWACU,Lightwave Acquisition Units,10.5,10.57
-LX,LexinFintech Holdings Ltd. ADR,0.69,0.83
-LZMH,LZ Technology Holdings Ltd,1.06,1.08
-MAAS,Maase Inc.,14.69,17.13
-MCAHU,Mountain Crest Acquisition 6 Units,10.29,10.31
-MCGA,Yorkville Acquisition Corp.,10.45,10.47
-MESH,Meshflow Acquisition Corp,10.18,10.2
-MGRT,Mega Fortune Co Ltd,156.0,148.0
-MIAC,Meridian3 Industrials Acquisition Corp,9.85,9.87
-MLAB,Mesa Laboratories  Inc.,145.63,150.52
-MMTXU,Miluna Acquisition Units,10.51,11.02
-MRCOU,Mercator Acquisition Units,10.0,10.05
-NPAC,New Providence Acquisition Corp III,10.6,10.61
-ONCH,1RT Acquisition Corp.,10.43,10.44
-PAAC,Proem Acquisition Corp I,10.09,10.11
-PACH,Pioneer Acquisition I Corp,10.45,10.46
-PERI,Perion Network Ltd,11.45,11.68
-PLYX,Polaryx Therapeutics  Inc,1.95,1.88
-PSQL,Pasqal Holding SA,5.33,6.24
-RFAMU,RF Acquisition III Units,10.16,10.37
-RGCO,RGC Resources Inc,23.83,23.83
-RILYG,BRC Group Holdings 5 00 Senior Notes due 2026,25.07,25.09
-RPD,Rapid7  Inc.,18.61,18.62
-RYTM,Rhythm Pharmaceuticals  Inc.,121.15,127.75
-SANG,Sangoma Technologies Corp,4.77,4.94
-SCPQ,Social Commerce Partners Corp,10.14,10.13
-SEVN,Seven Hills Realty Trust,6.92,6.66
-STFS,Star Fashion Culture Holdings Ltd,5.97,6.18
-TLNC,Talon Capital Corp.,10.31,10.33
-TRLN,Treeline Biosciences  Inc.,24.85,32.43
-TROO,TROOPS Inc,2.07,2.54
-TSAT,Telesat Corp,48.4,50.7
-VKTX,Viking Therapeutics  Inc.,34.63,39.69
-VLOSU,Velos Acquisition I Units,10.91,11.12
-VRXA,Veraxa Biotech AG,2.07,2.35
-WTG,Wintergreen Acquisition Corp,11.5,11.77
-XLAB,Exascale Labs Holdings Inc.,2.27,2.42
-YB,Yuanbao Inc ADR,11.74,12.55
-YSXT,YSX Tech Co Ltd,1.39,2.19
+CSBR,Champions Oncology Inc,4.84,6.06
+DMIIU,Drugs Made In America Acquisition II Units,10.26,10.41
+ECX,Ecarx Holdings Inc.,0.95,1.0
+ELOX,Eloxx Pharmaceuticals Inc,13.62,14.63
+FACTU,Fact II Acquisition Units,10.83,11.0
+FEAM,5E Advanced Materials  Inc.,2.59,2.61
+FERA,Fifth Era Acquisition Corp I,10.64,10.66
+FWACU,Futurewave Acquisition Units,10.13,10.35
+GCGR,General Catalyst Global Resilience Merger Corp,10.04,10.05
+GHXIU,Gores Holdings XI Units,10.05,10.05
+GPACU,General Purpose Acquisition Units,10.23,10.31
+HBNB,Hotel101 Global Holdings Corp,5.0,5.19
+HCIC,Hennessy Capital Investment Corp. VIII,10.03,10.05
+HCMA,HCM III Acquisition Corp,10.4,10.41
+HCWB,HCW Biologics Inc,1.15,1.17
+HSAI,Hesai Group ADR,14.66,14.76
+IACQ,Irenic Acquisition Corp,10.0,10.22
+IACQU,Irenic Acquisition Units,10.14,10.62
+ILLUU,Illumination Acquisition I Units,10.1,10.19
+IMMR,Immersion Corp,7.16,7.72
+IRD,Opus Genetics Inc,4.83,6.21
+IRDM,Iridium Communications Inc.,47.29,48.09
+JONE,Jones Ventures INTL Acquisition1 Corp,9.92,9.95
+KOD,Kodiak Sciences Inc.,121.11,123.09
+KTWO,K2 Capital Acquisition Corp,10.16,10.23
+LATA,Galata Acquisition Corp II,10.29,10.31
+LCCC,Lakeshore Acquisition III Corp.,10.75,10.81
+LFAC,Leapfrog Acquisition Corp,10.15,10.17
+LTGRU,Long Table Growth Units,10.14,10.15
+LWACU,Lightwave Acquisition Units,10.58,10.59
+LX,LexinFintech Holdings Ltd. ADR,0.69,0.9
+LZMH,LZ Technology Holdings Ltd,1.06,1.17
+MAAS,Maase Inc.,14.69,17.32
+MCAHU,Mountain Crest Acquisition 6 Units,10.29,10.52
+MNY,MoneyHero Ltd,0.61,0.63
+MTAK,Market Technology Acquisition Corp,9.93,9.94
+NANO,Forge Nano Holdings  Inc,4.75,4.91
+NPT,Texxon Holding Ltd,1.88,2.08
+NWGL,CL Workshop Group Ltd ADR,4.48,5.18
+ONMD,Onemednet Corp,6.62,6.92
+OSPR,Osprey Acquisition Corp. III,9.85,9.87
+PACHU,Pioneer Acquisition I Units,10.63,10.67
+PLCIU,Pelican Acquisition II Units,10.03,10.15
+POWW,Outdoor Holding Company.,2.88,2.95
+PPCB,Propanc Biopharma Inc,1.94,3.66
+PSQL,Pasqal Holding SA,5.33,6.52
+PTAC,Patriot Acquisition Corp,10.05,10.07
+PTOR,Praetorian Acquisition Corp,10.03,10.04
+RFAMU,RF Acquisition III Units,10.16,10.56
+RLAY,Relay Therapeutics  Inc.,20.39,22.81
+RNAQU,Rainier Acquisition Units,10.14,10.67
+RYTM,Rhythm Pharmaceuticals  Inc.,121.72,127.58
+SANG,Sangoma Technologies Corp,4.77,4.92
+SCPQ,Social Commerce Partners Corp,10.14,10.18
+SSAC,Spacsphere Acquisition Corp,10.22,10.23
+SWBI,Smith & Wesson Brands Inc,16.49,17.44
+TCGX,TCGX Acquisition Corp,10.06,10.09
+TDWDU,Tailwind 2 0 Acquisition Units,10.22,10.23
+TROO,TROOPS Inc,2.07,2.71
+TSAT,Telesat Corp,48.4,52.04
+UBCP,United Bancorp Inc,14.67,14.75
+VRXA,Veraxa Biotech AG,2.07,2.6
+WSBK,Winchester Bancorp Inc,14.44,14.5
+WTG,Wintergreen Acquisition Corp.,11.5,11.67
+WTGUU,Wintergreen Acquisition Units,12.47,13.15
+XNDU,Xanadu Quantum Technologies Ltd,3.0,3.08
+XTER,Xterax Corporation II,9.83,9.84
+YB,Yuanbao Inc ADR,11.74,12.31
