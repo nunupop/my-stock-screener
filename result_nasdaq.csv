@@ -1,82 +1,102 @@
 ﻿종목코드,종목명,진입가,오늘종가
-AESP,Aeon Acquisition I Corp,10.08,10.1
-ALKS,Alkermes Plc,53.15,67.91
-APXT,Apex Treasury Corporation,10.24,10.25
-ARCLU,ARC Group Acquisition I Units,10.3,10.35
-AVLN,Avalyn Pharma Inc,34.84,36.31
-AVRX,NextCure Inc,8.67,28.23
-BBNX,Beta Bionics  Inc.,18.77,23.47
+AACP,Apogee Acquisition Corp,10.17,10.18
+ABLV,Able View Global Inc.,2.76,3.41
+AGLT,Agility Robotics  Inc.,11.51,12.73
+AIFU,AIFU Inc.,12.71,12.88
+ALMR,Alamar Biosciences Inc,33.17,34.55
+ARQT,Arcutis Biotherapeutics  Inc.,31.31,33.1
+ASYS,Amtech Systems Inc,13.21,16.2
+AVR,Anteris Technologies Global Corp,6.34,6.59
+AVRX,NextCure Inc,8.67,28.0
+BDCIU,BTC Development Units,10.25,10.3
+BEAG,Bold Eagle Acquisition Corp,10.75,10.81
 BID,Tribeca Strategic Acquisition Corp,9.98,9.99
-BMHL,Bluemount Holdings Ltd,3.7,4.0
+BLUWU,Blue Water Acquisition III Units,10.5,10.81
 BREZ,Breeze Acquisition Corp II,10.15,10.17
-BZAI,Blaize Holdings Inc,0.22,0.3
-CATL,Catalyst Acquisition Corp,9.84,9.85
-CDNA,CareDx  Inc.,87.01,87.45
-CTHH,Qwest 6 750 Senior Notes due 2052,13.59,13.99
-DBCA,D Boral Acquisition I Corp,10.12,10.14
-ELOX,Eloxx Pharmaceuticals Inc,13.62,14.0
-ETRA,Electra Therapeutics  Inc.,10.11,10.92
-EURK,Eureka Acquisition Corp,11.59,11.6
-FACTU,Fact II Acquisition Units,10.83,11.0
-FFIV,F5  Inc.,412.53,436.95
-FIGX,FIGX Capital Acquisition Corp,10.43,10.44
-FORTY,Formula Systems 1985 Ltd ADR,129.23,135.7
-FRVO,Fervo Energy Co,12.94,16.55
-FWACU,Futurewave Acquisition Units,10.13,10.35
-HAVAU,Harvard Ave Acquisition Units,10.5,10.8
-HBNB,Hotel101 Global Holdings Corp,4.99,4.83
-HCWB,HCW Biologics Inc,1.08,1.33
-IACQU,Irenic Acquisition Units,10.14,10.94
-ILLUU,Illumination Acquisition I Units,10.1,10.2
-IMMR,Immersion Corp,7.16,8.05
-IMRN,Immuron Ltd ADR,1.09,1.1
-IQMX,Iqm Quantum Computers Oyj ADR,9.22,12.84
-IRDM,Iridium Communications Inc.,47.29,48.46
-KOD,Kodiak Sciences Inc.,121.11,132.74
+CBLL,CeriBell  Inc.,30.0,31.36
+CDNA,CareDx  Inc.,87.01,89.52
+CGCF,Cartesian Growth Corporation IV,9.82,9.83
+CHR,Cheer Holding Inc,1.36,1.44
+CMPS,Compass Pathways PLC ADR,9.76,11.21
+CSCO,Cisco Systems Inc,120.57,125.22
+CULP,Culp Inc,3.64,4.16
+DHC,Diversified Healthcare Trust,7.84,8.06
+DMIIU,Drugs Made In America Acquisition II Units,10.33,10.66
+ESLT,Elbit Systems Ltd.,762.2,842.45
+EVLV,Evolv Technologies Holdings  Inc.,5.11,5.7
+EWAV,East West Ave Acquisition Corp,9.97,9.98
+EXTR,Extreme Networks  Inc.,30.59,32.58
+FEAM,5E Advanced Materials  Inc.,2.59,3.08
+FLSC,Frazier Life Sciences Acquisition Corp. II,10.28,10.47
+FRVO,Fervo Energy Co,12.94,18.08
+FTEK,Fuel Tech Inc,1.41,1.48
+FXACU,FortuneX Acquisition Units,10.5,10.61
+GGAL,Grupo Financiero Galicia S.A. ADR,30.4,30.8
+GLBS,Globus Maritime Limited,2.99,3.16
+GPACU,General Purpose Acquisition Units,10.23,10.3
+GRCE,Grace Therapeutics  Inc,2.12,2.13
+GSHRU,Gesher Acquisition II Units,10.9,12.69
+GTERA,Globa Terra Acquisition Corporation,10.5,10.52
+GUAC,Berto Acquisition Corp II,9.91,9.95
+HCMA,HCM III Acquisition Corp,10.4,10.42
+HCMAU,HCM III Acquisition Units,10.44,10.45
+HSAI,Hesai Group ADR,14.66,15.7
+IA,Innovative Solutions and Support Inc,22.17,25.98
+IAM,Iambic Therapeutics  Inc.,20.22,24.46
+IGAC,Invest Green Acquisition Corporation,10.2,10.21
+ILLUU,Illumination Acquisition I Units,10.1,10.25
+IMMR,Immersion Corp,7.08,8.59
+IMRN,Immuron Ltd ADR,1.09,1.23
+IRLA,IRulya Therapeutics Inc,54.99,70.73
+KOD,Kodiak Sciences Inc.,121.11,134.4
+KYTX,Kyverna Therapeutics  Inc.,5.17,6.28
+LBTYA,Liberty Global Ltd Class A,11.35,11.71
 LEDRU,Leader s Advantage Acquisition Units,9.99,10.0
-LFAC,Leapfrog Acquisition Corp,10.15,10.17
-LIDR,AEye Inc,1.01,1.07
-LWACU,Lightwave Acquisition Units,10.58,10.59
-LX,LexinFintech Holdings Ltd. ADR,0.71,0.89
-LZMH,LZ Technology Holdings Ltd,1.06,1.06
-MAAS,Maase Inc.,14.92,19.63
-MKTX,MarketAxess Holdings Inc.,165.99,166.93
-MNY,MoneyHero Ltd,0.61,0.59
-MRCOU,Mercator Acquisition Units,10.06,10.11
-NHP,National Healthcare Properties  Inc.,16.04,16.46
-NPT,Texxon Holding Ltd,1.88,2.15
-NWGL,CL Workshop Group Ltd ADR,4.48,3.26
-ONMD,Onemednet Corp,6.62,6.8
-ORKA,Oruka Therapeutics  Inc.,109.55,121.75
-PCSA,Processa Pharmaceuticals Inc,17.55,20.29
+LFCR,Lifecore Biomedical  Inc.,6.49,6.53
+LMRI,Lumexa Imaging Holdings  Inc.,15.95,16.12
+MCGA,Yorkville Acquisition Corp.,10.46,10.48
+MGNI,Magnite  Inc.,31.16,32.97
+MGRT,Mega Fortune Co Ltd,156.0,158.0
+MIAC,Meridian3 Industrials Acquisition Corp,9.85,9.89
+MKTX,MarketAxess Holdings Inc.,165.99,167.12
+MRCOU,Mercator Acquisition Units,10.06,10.1
+NANO,Forge Nano Holdings  Inc,4.75,6.0
+NCO,Southern Cross Acquisition I Corp,10.02,10.03
+NCT,Intercont (Cayman) Ltd,1.65,7.95
+NHP,National Healthcare Properties  Inc.,16.04,17.27
+NTCT,NetScout Systems  Inc.,36.8,38.68
+OIM,OneIM Acquisition Corp,10.12,10.5
+PACHU,Pioneer Acquisition I Units,10.63,10.71
+PDEX,Pro-Dex Inc,71.49,73.15
 PECE,Peace Acquisition Corp,10.11,10.11
-PERI,Perion Network Ltd,11.45,11.61
-PFX,PhenixFIN Corp,43.49,45.04
-PRVA,Privia Health Group Inc,26.84,26.96
-PTAC,Patriot Acquisition Corp,10.05,10.07
-PTOR,Praetorian Acquisition Corp,10.03,10.04
-PVLA,Palvella Therapeutics Inc,175.92,181.2
-RGCO,RGC Resources Inc,23.83,24.35
-RLAY,Relay Therapeutics  Inc.,20.39,23.56
-RSVR,Reservoir Media Inc,11.14,11.68
-RYTM,Rhythm Pharmaceuticals  Inc.,122.73,128.01
-SANG,Sangoma Technologies Corp,4.77,4.95
-SCPQ,Social Commerce Partners Corp,10.14,10.18
-SFIX,Stitch Fix  Inc.,2.94,3.29
-SHOP,Shopify Inc.,154.08,168.26
+PERI,Perion Network Ltd,11.41,11.61
+PHOE,Phoenix Asia Holdings Ltd,19.9,21.1
+PLYX,Polaryx Therapeutics  Inc,1.95,2.76
+PPCB,Propanc Biopharma Inc,1.94,4.38
+PRVA,Privia Health Group Inc,26.88,27.22
+PTAC,Patriot Acquisition Corp,10.05,10.08
+PTOR,Praetorian Acquisition Corp,10.03,10.05
+PVLA,Palvella Therapeutics Inc,175.92,180.87
+RDI,Reading International Inc Class A,2.0,2.05
+RFIL,RF Industries Ltd,7.81,8.32
+RREV,RRE Ventures Acquisition Corp,9.95,9.97
+SCATU,Southern Cross Acquisition II Units,10.1,10.1
+SHOP,Shopify Inc.,154.08,166.63
 SOHOO,Sotherly Hotels Cum Redeemable Perptual 7.875 Pref Shs Series C,3.7,3.75
-SPEG,Silver Pegasus Acquisition Corp.,10.51,10.52
-SPWH,Sportsman's Warehouse Holdings Inc,1.65,2.62
-TATT,TAT Technologies Ltd,42.64,43.4
+SPTX,Seaport Therapeutics Inc,21.97,22.37
+SPWH,Sportsman's Warehouse Holdings Inc,1.65,2.61
+TCMD,Tactile Systems Technology  Inc.,28.14,29.36
 TDWDU,Tailwind 2 0 Acquisition Units,10.22,10.23
-TLAC,Three Lions Acquisition Corp,9.88,9.89
-TROO,TROOPS Inc,2.07,2.93
-WTGUU,Wintergreen Acquisition Units,12.47,13.7
-XENE,Xenon Pharmaceuticals Inc.,42.1,52.86
-XHLD,TEN Holdings Inc,0.87,1.42
-XTER,Xterax Corporation II,9.83,9.84
-YB,Yuanbao Inc ADR,12.58,12.77
-YDES,YD Bio Ltd,7.18,7.68
-YICC,Yorkville International Capital Corp,9.9,9.91
-YTRA,Yatra Online Inc,0.87,1.06
-ZKP,Lafayette Digital Acquisition Corp I,10.12,10.13
+TROO,TROOPS Inc,2.07,3.5
+TSGB,Treasure Global Inc,4.42,4.74
+TWLV,Twelve Seas Investment Company III,10.23,11.0
+TXG,10x Genomics  Inc.,65.05,70.14
+VHCP,Vine Hill Capital Investment Corp II,10.14,10.16
+WIMI,WiMi Hologram Cloud Inc,0.5,2.29
+WTGUU,Wintergreen Acquisition Units,12.47,15.5
+XCBE,X3 Acquisition Corp Ltd,10.1,10.23
+XENE,Xenon Pharmaceuticals Inc.,42.1,56.17
+YDES,YD Bio Ltd,7.18,7.8
+YHGJ,Yunhong Green CTI Ltd,3.61,3.83
+YTRA,Yatra Online Inc,0.87,1.05
+ZKP,Lafayette Digital Acquisition Corp I,10.12,10.2
