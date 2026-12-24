@@ -1,103 +1,50 @@
 ﻿종목코드,종목명,진입가,오늘종가
-AAME,Atlantic American Corp,1.46,1.67
-AEAQ,Activate Energy Acquisition Corp,10.19,10.24
-AGLT,Agility Robotics  Inc.,10.77,16.17
-ALF,Centurion Acquisition Corp.,10.95,10.9
-ANNA,AleAnna Inc,2.5,2.83
-APEI,American Public Education  Inc.,46.26,46.59
-ATPC,Agape ATP Corp,1.38,1.72
-AXIN,Axiom Intelligence Acquisition Corp 1,10.45,10.46
-AXNX,Axonex AI Group Limited,1.18,1.27
-BDCIU,BTC Development Units,10.25,10.35
+AGLT,Agility Robotics  Inc.,10.77,15.82
+APEI,American Public Education  Inc.,46.58,47.0
 BID,Tribeca Strategic Acquisition Corp,9.99,10.0
-BLUW,Blue Water Acquisition Corp III,10.48,10.48
-BLZR,Trailblazer Acquisition Corp.,10.33,10.34
+BOF,BranchOut Food Inc,2.05,2.08
 BPAC,Blueport Acquisition Ltd,10.36,10.38
-BPACU,Blueport Acquisition Units,10.71,11.0
-CATL,Catalyst Acquisition Corp,9.84,9.85
-CEPO,Cantor Equity Partners I Inc,10.86,10.87
-CSBR,Champions Oncology Inc,5.65,13.1
-CULP,Culp Inc,3.63,4.53
-DAAQ,Digital Asset Acquisition Corp,10.57,10.58
-DBCA,D Boral Acquisition I Corp,10.12,10.15
-DHC,Diversified Healthcare Trust,7.97,8.26
-DNMX,Dynamix Corp III,10.2,10.22
-DOGZ,Dogness International Corp,0.79,0.96
-DXLG,Destination XL Group Inc,0.46,0.49
-ELUT,Elutia Inc,1.02,1.15
-EWAV,East West Ave Acquisition Corp,9.97,9.98
-FGII,FG Imperii Acquisition Corp,10.14,10.15
-FIGX,FIGX Capital Acquisition Corp,10.43,10.44
-FLSC,Frazier Life Sciences Acquisition Corp. II,10.28,10.45
-FMACU,Future Money Acquisition Units,10.3,10.5
-FTEK,Fuel Tech Inc,1.41,1.49
-GLBS,Globus Maritime Limited,2.99,3.1
-GSRF,GSR IV Acquisition Corp,10.36,10.37
-GSRV,GSR V Acquisition Corp,9.97,9.98
-HCMA,HCM III Acquisition Corp,10.4,10.42
-HCMAU,HCM III Acquisition Units,10.44,10.45
-HRMY,Harmony Biosciences Holdings  Inc.,36.37,41.21
-HSAI,Hesai Group ADR,14.66,17.39
-INAC,Indigo Acquisition Corp,10.49,10.5
-IPM,Intelligent Protection Management Corp,1.96,1.99
-IPVV,InterPrivate Investment Partners V Inc,9.91,9.92
-ISNR,Snow Rothschild Acquisition Corp,9.88,9.89
-JOYY,Joyy Inc ADR,83.95,86.32
-KTWO,K2 Capital Acquisition Corp,10.17,10.19
-LBTYB,Liberty Global Ltd Class B,13.45,17.27
-LCCC,Lakeshore Acquisition III Corp.,10.81,10.84
+CCCT,Columbus Circle Capital Corp III,9.87,9.89
+CLNN,Clene Inc,4.84,5.07
+DAAQ,Digital Asset Acquisition Corp,10.57,10.59
+DGICB,Donegal Group Inc Class B,35.58,37.26
+ELUT,Elutia Inc,1.02,1.13
+ESLT,Elbit Systems Ltd.,818.07,847.32
+ETS,Elite Express Holding Inc.,2.4,3.46
+EWAV,East West Ave Acquisition Corp,9.97,10.02
+FERA,Fifth Era Acquisition Corp I,10.66,10.68
+FMAC,Future Money Acquisition Corp,10.21,10.22
+FMACU,Future Money Acquisition Units,10.3,10.31
+FTEK,Fuel Tech Inc,1.37,1.51
+GHXIU,Gores Holdings XI Units,10.1,10.11
+HRMY,Harmony Biosciences Holdings  Inc.,36.37,41.17
+INTJ,Intelligent Group Limited,2.57,3.05
+IPM,Intelligent Protection Management Corp,1.96,2.06
+LFCR,Lifecore Biomedical  Inc.,6.49,6.56
 LOAN,Manhattan Bridge Capital Inc,3.48,3.54
-LPBBU,Launch Two Acquisition Units,11.75,11.71
-MCAH,Mountain Crest Acquisition 6 Corp,10.17,10.18
-MCAHU,Mountain Crest Acquisition 6 Units,10.31,10.4
-MCGAU,Yorkville Acquisition Units,10.48,10.52
-MEVO,M Evo Global Acquisition Corp II,10.09,10.1
-MGRX,Mangoceuticals Inc,0.36,0.36
-MIAC,Meridian3 Industrials Acquisition Corp,9.87,9.9
-MKLY,McKinley Acquisition Corp,10.36,10.41
+LXEH,Lixiang Education Holding Co.  Ltd. ADR,1.58,1.91
+MGRT,Mega Fortune Co Ltd,170.61,173.1
 MRCO,Mercator Acquisition Corp,9.92,9.95
-MUZE,Muzero Acquisition Corp,10.1,10.14
-NCO,Southern Cross Acquisition I Corp,10.02,10.07
-NCT,Intercont (Cayman) Ltd,1.56,7.7
-NEUP,Neuphoria Therapeutics Inc,2.93,3.0
-NSIT,Insight Enterprises Inc,173.21,172.22
-NTWO,Newbury Street II Acquisition Corp,10.99,11.06
+NPAC,New Providence Acquisition Corp III,10.61,10.63
+NTWO,Newbury Street II Acquisition Corp,10.99,11.05
 NTWOU,Newbury Street II Acquisition Units,11.3,12.0
-OBA,Oxley Bridge Acquisition Ltd,10.45,10.46
-OCLT,OceanLight Acquisition Corp,10.04,10.09
-OHAC,Oceanhawk Acquisition Corp,10.08,10.09
-OIG,Orion180 Insurance Group Inc.,10.7,10.79
-ORIQ,Origin Investment Corp I,10.52,10.53
-OSPN,Onespan Inc,26.15,26.92
+OHAC,Oceanhawk Acquisition Corp,10.09,10.1
 OSPR,Osprey Acquisition Corp. III,9.87,9.88
-PALO,Paloma Acquisition Corp I,10.07,10.12
-PAYS,Paysign Inc,14.03,16.55
-PTOR,Praetorian Acquisition Corp,10.03,10.06
-RFAM,RF Acquisition Corp III,10.06,10.08
-RFIL,RF Industries Ltd,7.81,8.95
-RNAQU,Rainier Acquisition Units,10.25,10.5
-SANA,Sana Biotechnology  Inc.,2.77,2.98
-SCPQU,Social Commerce Partners Units,10.3,10.36
-SDHI,Siddhi Acquisition Corp,10.7,10.71
-SHOT,RMG ML Sports Holdings,9.95,9.98
-SIMA,SIM Acquisition Corp. I,10.97,11.0
-SNT,Senstar Technologies Corp,2.45,2.48
-SOCA,Solarius Capital Acquisition Corp.,10.47,10.49
-SONO,Sonos  Inc.,19.84,20.88
-SSNC,SS&C Technologies Holdings  Inc.,79.54,81.28
-SUMA,SUMA Acquisition Corp,10.02,10.05
-SVAQU,Silicon Valley Acquisition Units,11.05,23.97
-SZZL,Sizzle Acquisition Corp. II,10.6,10.61
-TACHU,Titan Acquisition Units,10.79,11.21
-THEOU,BOA Acquisition II Units,10.25,10.3
-TLAC,Three Lions Acquisition Corp,9.88,9.89
-TSAT,Telesat Corp,50.7,56.06
-TWST,Twist Bioscience Corporation,135.34,139.03
-UG,United Guardian Inc,9.16,9.17
-UZX,Linkage Global Inc,2.55,2.95
-VHCPU,Vine Hill Capital Investment II Units,10.2,10.21
-VSEC,VSE Corporation,194.48,206.54
-XHLD,TEN Holdings Inc,1.06,2.14
-XTERU,Xterax II Units,9.91,9.92
-YB,Yuanbao Inc ADR,12.58,12.84
-ZJYL,Jin Medical International Ltd,4.91,4.75
+PFX,PhenixFIN Corp,43.53,46.0
+PHOE,Phoenix Asia Holdings Ltd,19.9,21.95
+PLMK,Plum Acquisition Corp. IV,10.71,10.72
+PTORU,Praetorian Acquisition Units,10.08,10.15
+RFIL,RF Industries Ltd,7.81,9.41
+RNGT,Range Capital Acquisition Corp II,10.28,10.29
+RREVU,RRE Ventures Acquisition Units,10.02,10.08
+SANA,Sana Biotechnology  Inc.,2.77,2.7
+SCPQU,Social Commerce Partners Units,10.3,10.47
+SOCA,Solarius Capital Acquisition Corp.,10.47,10.5
+TRMD,Torm PLC,37.77,38.09
+TWLVU,Twelve Seas Investment III Units,10.2,10.25
+VLOSU,Velos Acquisition I Units,11.12,11.28
+VMAR,Vision Marine Technologies Inc.,5.36,5.93
+VSECU,Vse Corporation Tangible Equity Units,49.67,49.95
+VSNT,Versant Media Group Inc,37.72,41.52
+XHLD,TEN Holdings Inc,1.18,2.28
+XTER,Xterax Corporation II,9.84,9.85
